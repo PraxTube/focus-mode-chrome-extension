@@ -1,27 +1,39 @@
 {
-  "manifest_version": 2,
+  "manifest_version": 3,
   "name": "Focus Mode",
   "version": "1.0",
   "description": "Redirect distracting websites to a focus reminder.",
   "permissions": [
-    "webRequest",
-    "webRequestBlocking",
+    "declarativeNetRequest",
+    "alarms"
+  ],
+  "host_permissions": [
     "*://*.whatsapp.com/*",
     "*://whatsapp.com/*",
 
     "*://*.proton.me/*",
     "*://proton.me/*",
 
+    "*://*.gmail.com/*",
+    "*://gmail.com/*",
+    "*://*.mail.google.com/*",
+    "*://mail.google.com/*",
+
     "*://*.notion.so/*",
     "*://notion.so/*",
     "*://*.notion.com/*",
     "*://notion.com/*",
 
+    "*://*.app.notion.com/*",
+    "*://app.notion.com/*",
+
+    "*://*.skool.com/*",
+    "*://skool.com/*",
+
     "*://*.itch.io/*",
     "*://itch.io/*",
 
-    "*://*.github.com/PraxTube",
-    "*://github.com/PraxTube",
+    "*://github.com/PraxTube*",
 
     "*://*.youtube.com/*",
     "*://youtube.com/*",
@@ -35,14 +47,27 @@
     "*://*.twitter.com/*",
     "*://twitter.com/*",
 
+    "*://*.amazon.com/*",
+    "*://amazon.com/*",
+
+    "*://*.amazon.de/*",
+    "*://amazon.de/*",
+
     "*://*.x.com/*",
     "*://x.com/*"
   ],
   "background": {
-    "scripts": ["redirect.js"]
+    "service_worker": "redirect.js"
   },
   "web_accessible_resources": [
-    "focus.html"
+    {
+      "resources": [
+        "focus.html"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
   ],
   "icons": {
     "16": "icon.png",

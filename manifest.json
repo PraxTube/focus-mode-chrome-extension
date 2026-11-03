@@ -27,6 +27,9 @@
     "*://*.app.notion.com/*",
     "*://app.notion.com/*",
 
+    "*://*.crunchyroll.com/*",
+    "*://crunchyroll.com/*",
+
     "*://*.skool.com/*",
     "*://skool.com/*",
 

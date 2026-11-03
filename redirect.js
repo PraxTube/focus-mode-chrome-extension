@@ -14,7 +14,8 @@ const blockedFilters = [
   "||twitter.com",
   "||x.com",
   "||amazon.com",
-  "||amazon.de"
+  "||amazon.de",
+  "||crunchyroll.com"
 ];
 
 const githubRegex = "^https://github\\.com/PraxTube.*";
@@ -26,15 +27,16 @@ function isFocusTime() {
   if (now.getDay() === 0) {
     return false;
   }
+  // Saturday = no focus mode
+  if (now.getDay() === 6) {
+    return false;
+  }
 
   const minutes = now.getHours() * 60 + now.getMinutes();
 
-  // Focus:
-  // 00:00 - 18:00
-  // 21:30 - midnight
   return (
     (minutes >= 0 && minutes <= 18 * 60) ||
-    minutes >= 21 * 60 + 30
+    minutes >= 22 * 60 + 15
   );
 }
 

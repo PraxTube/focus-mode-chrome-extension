@@ -5,7 +5,9 @@
   "description": "Redirect distracting websites to a focus reminder.",
   "permissions": [
     "declarativeNetRequest",
-    "alarms"
+    "storage",
+    "alarms",
+    "tabs"
   ],
   "host_permissions": [
     "*://*.whatsapp.com/*",

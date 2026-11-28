@@ -93,7 +93,7 @@ async function updateRules() {
 function isFocusTime() {
   const now = new Date();
 
-  if (now.getDay() === 0 || now.getDay() === 6) {
+  if (now.getDay() === 0) {
     return false;
   }
 

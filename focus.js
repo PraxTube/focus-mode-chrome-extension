@@ -52,7 +52,7 @@ typingElement.addEventListener("input", async () => {
 
       if (response?.success) {
         statusElement.textContent =
-          "✓ This tab is now unlocked. Enjoy your freedom.";
+          "✓ This tab is now unlocked.";
 
         statusElement.classList.add("success");
       } else {

@@ -2,7 +2,7 @@ const QUOTES = [
   "Whatever you do, work heartily, as for the Lord and not for men. - Proverbs 16:3",
   "Commit to the Lord whatever you do, and he will establish your plans. - Proverbs 3:5-6",
   "Trust in the Lord with all your heart and lean not on your own understanding; in all your ways submit to him, and he will make your paths straight. - Psalms 37:5",
-  "Whether you turn to the right or to the left, your ears will hear a voice behind you, saying, ‘This is the way; walk in it. - Isaiah 30:21",
+  "Whether you turn to the right or to the left, your ears will hear a voice behind you, saying, 'This is the way; walk in it. - Isaiah 30:21",
   "Diligent hands will rule, but laziness ends in forced labor. - Proverbs 12:24",
   "Whatever you do, work at it with all your heart, as working for the Lord, not for human masters, since you know that you will receive an inheritance from the Lord as a reward. - Colossians 3:23-24",
   "All hard work brings a profit, but mere talk leads only to poverty. - Proverbs 14:23",

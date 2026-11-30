@@ -4,7 +4,7 @@ const QUOTES = [
   "Trust in the Lord with all your heart and lean not on your own understanding; in all your ways submit to him, and he will make your paths straight. - Psalms 37:5",
   "Whether you turn to the right or to the left, your ears will hear a voice behind you, saying, 'This is the way; walk in it. - Isaiah 30:21",
   "Diligent hands will rule, but laziness ends in forced labor. - Proverbs 12:24",
-  "Whatever you do, work at it with all your heart, as working for the Lord, not for human masters, since you know that you will receive an inheritance from the Lord as a reward. - Colossians 3:23-24",
+  "Whatever you do, work at it with all your heart, as working for the Lord, not for human masters, since you know that you will receive an inheritance from the Lord as a reward. It is the Lord Christ you are serving. - Colossians 3:23-24",
   "All hard work brings a profit, but mere talk leads only to poverty. - Proverbs 14:23",
   "Whatever your hand finds to do, do it with all your might. - Ecclesiastes 9:10",
   "Therefore, my dear brothers and sisters, stand firm. Let nothing move you. Always give yourselves fully to the work of the Lord, because you know that your labor in the Lord is not in vain. - 1 Corinthians 15:58",
